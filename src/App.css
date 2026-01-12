@@ -1,0 +1,64 @@
+/* --- Global resets (optional) -------------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  color: #0d3b66;           /* Deep blue text */
+  line-height: 1.6;
+}
+
+/* --- App wrapper ---------------------------------------------------------- */
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+/* --- Hero / Heading block ------------------------------------------------- */
+.App h2 {
+  max-width: 900px;
+  margin: 80px auto 40px;   /* center + breathing room */
+  padding: 0 20px;
+  font-size: 20px;
+  font-weight: 400;
+  white-space: pre-line;    /* preserve the line breaks you put in JSX */
+  background-color: #e6f0ff; /* light blue backdrop */
+  border-left: 6px solid #0d3b66;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+/* --- Links styled like buttons (if you use <Link>) ----------------------- */
+a {
+  text-decoration: none;
+}
+
+a.btn-link {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 10px 24px;
+  background-color: #0d3b66;
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+a.btn-link:hover {
+  background-color: #0057b8;
+}
+
+/* --- Responsive tweaks ---------------------------------------------------- */
+@media (max-width: 768px) {
+  .App h2 {
+    font-size: 18px;
+    margin: 60px 20px;
+  }
+}
